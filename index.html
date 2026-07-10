@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GEMX — The World's First Gemstone-Backed Digital Asset</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ TOP NAV ============ -->
+<header class="topnav">
+  <div class="topnav__inner">
+    <a class="brand" href="#top">
+      <span class="brand__mark">◈</span> GEMX
+    </a>
+    <nav class="topnav__links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#tokenomics">Tokenomics</a>
+      <a href="#reserve">Reserve</a>
+      <a href="#redemption">Redemption</a>
+      <a href="#docs">Docs</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="btn btn--gold btn--sm">Connect Wallet</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO + DASHBOARD MOCKUPS ============ -->
+  <section class="hero-grid">
+
+    <!-- LEFT: Marketing hero -->
+    <div class="panel hero-panel">
+      <div class="hero-copy">
+        <h1>The World's First<br>Gemstone-Backed<br>Digital Asset</h1>
+        <p class="hero-sub">Each GEMX token is backed by certified precious gemstones held in secure Swiss vaults.</p>
+        <div class="hero-cta">
+          <button class="btn btn--gold">Buy GEMX</button>
+          <button class="btn btn--ghost">Whitepaper</button>
+        </div>
+      </div>
+
+      <div class="hero-gem" aria-hidden="true">
+        <svg viewBox="0 0 260 260" class="gem-svg">
+          <defs>
+            <linearGradient id="gemGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#eafcff"/>
+              <stop offset="35%" stop-color="#9fe8f0"/>
+              <stop offset="65%" stop-color="#4fb8d6"/>
+              <stop offset="100%" stop-color="#2a6f8f"/>
+            </linearGradient>
+          </defs>
+          <polygon points="130,10 200,70 235,90 130,250 25,90 60,70" fill="url(#gemGrad)" opacity="0.95"/>
+          <polygon points="130,10 200,70 130,110 60,70" fill="#fff" opacity="0.55"/>
+          <polygon points="60,70 130,110 100,150 25,90" fill="#bdeef7" opacity="0.7"/>
+          <polygon points="200,70 235,90 160,150 130,110" fill="#7fd2e6" opacity="0.7"/>
+          <polygon points="100,150 130,110 160,150 130,250" fill="#3a8fae" opacity="0.85"/>
+          <polygon points="25,90 100,150 130,250" fill="#2a6f8f" opacity="0.9"/>
+          <polygon points="235,90 160,150 130,250" fill="#1f5c78" opacity="0.9"/>
+        </svg>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-card">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Backed by Real Gemstones</span>
+          <span class="stat-sub">Verifiable reserves</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">100,000,000</span>
+          <span class="stat-label">Total Token Supply</span>
+          <span class="stat-sub">GEMX</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">$25,680,000</span>
+          <span class="stat-label">Total Reserve Value</span>
+          <span class="stat-sub">USD</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">Audited &amp; Verified</span>
+          <span class="stat-label">Secure &amp; Transparent</span>
+        </div>
+      </div>
+
+      <div class="why-gemx">
+        <h2>Why GEMX?</h2>
+        <p>GEMX combines the timeless value of precious gemstones with the efficiency of blockchain technology.</p>
+        <div class="why-grid">
+          <div class="why-item">
+            <span class="why-icon">◆</span>
+            <strong>Asset Backed</strong>
+            <span>Each token is backed by certified gemstones.</span>
+          </div>
+          <div class="why-item">
+            <span class="why-icon">◎</span>
+            <strong>Transparent</strong>
+            <span>Real-time proof of reserves and on-chain verification.</span>
+          </div>
+          <div class="why-item">
+            <span class="why-icon">🛡</span>
+            <strong>Secure</strong>
+            <span>Swiss custody, insured and fully audited.</span>
+          </div>
+          <div class="why-item">
+            <span class="why-icon">⇄</span>
+            <strong>Redeemable</strong>
+            <span>Redeem your tokens for physical gemstones.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Dashboard mockup 1 (main) -->
+    <div class="panel window-panel window--main">
+      <div class="window-titlebar">
+        <span class="brand brand--sm"><span class="brand__mark">◈</span> GEMX</span>
+        <div class="window-controls">
+          <span class="icon-btn">🔔</span>
+          <span class="user-chip">John Doe ▾</span>
+        </div>
+      </div>
+      <div class="window-body window-body--split">
+        <aside class="dash-sidebar">
+          <a class="side-link is-active">▦ Dashboard</a>
+          <a class="side-link">◈ Buy Tokens</a>
+          <a class="side-link">✔ KYC Verification</a>
+          <a class="side-link">💳 My Wallet</a>
+          <a class="side-link">≡ Transactions</a>
+          <a class="side-link">🛡 Proof of Reserve</a>
+          <a class="side-link">⇄ Redemption</a>
+          <a class="side-link">📄 Documents</a>
+          <a class="side-link">☎ Support</a>
+          <a class="side-link side-link--logout">⎋ Logout</a>
+        </aside>
+        <section class="dash-main">
+          <h3 class="dash-title">Dashboard</h3>
+          <div class="dash-summary">
+            <div class="mini-stat">
+              <span class="mini-label">My Balance</span>
+              <span class="mini-value">25,000.00 <em>GEMX</em></span>
+              <span class="mini-sub">= $12,750.00 USD</span>
+            </div>
+            <div class="mini-stat">
+              <span class="mini-label">Reserve Backing</span>
+              <span class="mini-value mini-value--good">102.48%</span>
+              <span class="mini-sub">Fully Backed</span>
+            </div>
+            <div class="mini-stat">
+              <span class="mini-label">KYC Status</span>
+              <span class="mini-value mini-value--good">Verified</span>
+              <span class="mini-sub">Advanced</span>
+            </div>
+            <div class="mini-stat">
+              <span class="mini-label">Total Holders</span>
+              <span class="mini-value">3,245</span>
+              <span class="mini-sub">+ 12.5%</span>
+            </div>
+          </div>
+
+          <div class="dash-columns">
+            <div class="card">
+              <h4>Reserve Overview</h4>
+              <div class="donut-row">
+                <svg viewBox="0 0 42 42" class="donut">
+                  <circle class="donut-ring" cx="21" cy="21" r="15.9" />
+                  <circle class="donut-seg" cx="21" cy="21" r="15.9" stroke="#3b82f6" stroke-dasharray="43 57" stroke-dashoffset="25"/>
+                  <circle class="donut-seg" cx="21" cy="21" r="15.9" stroke="#8b5cf6" stroke-dasharray="20 80" stroke-dashoffset="-18"/>
+                  <circle class="donut-seg" cx="21" cy="21" r="15.9" stroke="#ef4444" stroke-dasharray="15 85" stroke-dashoffset="-38"/>
+                  <circle class="donut-seg" cx="21" cy="21" r="15.9" stroke="#22c55e" stroke-dasharray="12 88" stroke-dashoffset="-53"/>
+                  <circle class="donut-seg" cx="21" cy="21" r="15.9" stroke="#6b7280" stroke-dasharray="10 90" stroke-dashoffset="-65"/>
+                </svg>
+                <ul class="legend">
+                  <li><i style="background:#3b82f6"></i>Diamonds <b>43%</b></li>
+                  <li><i style="background:#8b5cf6"></i>Sapphires <b>20%</b></li>
+                  <li><i style="background:#ef4444"></i>Rubies <b>15%</b></li>
+                  <li><i style="background:#22c55e"></i>Emeralds <b>12%</b></li>
+                  <li><i style="background:#6b7280"></i>Others <b>10%</b></li>
+                </ul>
+              </div>
+            </div>
+            <div class="card">
+              <h4>Reserve Value Trend</h4>
+              <svg viewBox="0 0 220 90" class="sparkline">
+                <polyline points="0,70 30,60 60,65 90,40 120,45 150,25 180,30 220,10" fill="none" stroke="#d4af37" stroke-width="2.5"/>
+              </svg>
+              <div class="sparkline-axis"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span></div>
+            </div>
+          </div>
+
+          <div class="dash-columns dash-columns--bottom">
+            <div class="card">
+              <h4>Recent Transactions</h4>
+              <ul class="tx-list">
+                <li><span class="tx-dot tx-dot--buy">↓</span> Buy <span class="tx-amt tx-amt--pos">+5,000 GEMX</span><span class="tx-date">Jun 12, 2024</span><span class="tx-hash">0x81E2...C204</span></li>
+                <li><span class="tx-dot tx-dot--redeem">↑</span> Redemption <span class="tx-amt tx-amt--neg">-2,000 GEMX</span><span class="tx-date">Jun 08, 2024</span><span class="tx-hash">0x4C23...B2A1</span></li>
+                <li><span class="tx-dot tx-dot--buy">↓</span> Buy <span class="tx-amt tx-amt--pos">+10,000 GEMX</span><span class="tx-date">Jun 02, 2024</span><span class="tx-hash">0x9AB5...C89A</span></li>
+                <li><span class="tx-dot tx-dot--transfer">⇄</span> Transfer <span class="tx-amt tx-amt--pos">+1,500 GEMX</span><span class="tx-date">May 28, 2024</span><span class="tx-hash">0xB887...E1F5</span></li>
+              </ul>
+              <a class="view-all" href="#">View All</a>
+            </div>
+            <div class="card">
+              <h4>Quick Actions</h4>
+              <div class="quick-actions">
+                <button class="qa"><span>◈</span>Buy GEMX<em>Purchase tokens using USDT</em></button>
+                <button class="qa"><span>⇄</span>Redeem GEMX<em>Redeem for physical gemstones</em></button>
+                <button class="qa"><span>🛡</span>Proof of Reserve<em>View reserve vault &amp; reports</em></button>
+                <button class="qa"><span>⬇</span>Download Documents<em>KYC, Legal, Whitepaper</em></button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- Phone-style mockup grid -->
+    <div class="phone-grid">
+    <!-- Dashboard mockup 2: Buy GEMX -->
+    <div class="panel window-panel window--phone">
+      <div class="window-titlebar window-titlebar--phone">
+        <span class="back-arrow">‹</span>
+        <span class="phone-title">Buy GEMX</span>
+        <span class="dots">⋮</span>
+      </div>
+      <div class="window-body window-body--phone">
+        <div class="card card--flush">
+          <span class="mini-label">You Pay</span>
+          <div class="pay-row">
+            <span class="pay-amt">1,000</span>
+            <span class="pill">USDT ▾</span>
+          </div>
+          <span class="mini-sub">Balance: 1,250 USDT</span>
+        </div>
+        <div class="swap-icon">⇅</div>
+        <div class="card card--flush">
+          <span class="mini-label">You Receive</span>
+          <div class="pay-row">
+            <span class="pay-amt">1,960.78</span>
+            <span class="pill">GEMX ▾</span>
+          </div>
+          <span class="mini-sub">Rate: 1 GEMX = $0.51 USD</span>
+        </div>
+        <button class="btn btn--gold btn--block">Buy Now</button>
+      </div>
+    </div>
+
+    <!-- Dashboard mockup 3: Proof of Reserve -->
+    <div class="panel window-panel window--phone">
+      <div class="window-titlebar window-titlebar--phone">
+        <span class="back-arrow">‹</span>
+        <span class="phone-title">Proof of Reserve</span>
+        <span class="dots">⋮</span>
+      </div>
+      <div class="window-body window-body--phone">
+        <div class="reserve-hero">
+          <span class="mini-label">Total Reserve Value</span>
+          <span class="reserve-big">$25,680,000 <small>USD</small></span>
+          <span class="mini-value--good">102.48%</span>
+          <span class="mini-sub">Backing Ratio</span>
+        </div>
+        <ul class="asset-list">
+          <li><span>Diamonds</span><span>$11,558,000</span><span class="asset-pct">45%</span></li>
+          <li><span>Sapphires</span><span>$5,136,000</span><span class="asset-pct">20%</span></li>
+          <li><span>Rubies</span><span>$3,852,000</span><span class="asset-pct">15%</span></li>
+          <li><span>Emeralds</span><span>$2,568,000</span><span class="asset-pct">10%</span></li>
+          <li><span>Others</span><span>$2,568,000</span><span class="asset-pct">10%</span></li>
+        </ul>
+        <button class="btn btn--ghost btn--block">View Full Report</button>
+      </div>
+    </div>
+
+    <!-- Dashboard mockup 4: Redemption -->
+    <div class="panel window-panel window--phone">
+      <div class="window-titlebar window-titlebar--phone">
+        <span class="back-arrow">‹</span>
+        <span class="phone-title">Redemption</span>
+        <span class="dots">⋮</span>
+      </div>
+      <div class="window-body window-body--phone">
+        <div class="card card--flush">
+          <span class="mini-label">Your Balance</span>
+          <span class="mini-value">25,000.00 <em>GEMX</em></span>
+          <span class="mini-sub">= $12,750.00 USD</span>
+        </div>
+        <div class="field-row"><span>Minimum Redemption</span><b>5,000 GEMX</b></div>
+        <div class="field-row"><span>Available for Redemption</span><b>20,000 GEMX</b></div>
+        <button class="btn btn--gold btn--block">New Redemption Request</button>
+        <h5 class="sub-heading">Redemption History</h5>
+        <ul class="history-list">
+          <li><span>Request ID: #RDM1345</span><span class="tag tag--approved">Approved</span><span>2,000 GEMX</span><span class="tx-date">Nov 24, 2024</span></li>
+          <li><span>Request ID: #RDM1123</span><span class="tag tag--pending">Pending</span><span>1,000 GEMX</span><span class="tx-date">Nov 18, 2024</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Dashboard mockup 5: KYC Verification -->
+    <div class="panel window-panel window--phone">
+      <div class="window-titlebar window-titlebar--phone">
+        <span class="back-arrow">‹</span>
+        <span class="phone-title">KYC Verification</span>
+        <span class="dots">⋮</span>
+      </div>
+      <div class="window-body window-body--phone">
+        <ol class="kyc-steps">
+          <li class="kyc-step is-done"><span class="kyc-num">1</span>Personal Information<em>Completed</em></li>
+          <li class="kyc-step is-done"><span class="kyc-num">2</span>Identity Document<em>Completed</em></li>
+          <li class="kyc-step is-active"><span class="kyc-num">3</span>Selfie Verification<em>In Review</em></li>
+          <li class="kyc-step"><span class="kyc-num">4</span>Address Proof<em>Completed</em></li>
+        </ol>
+        <div class="kyc-check">
+          <span class="kyc-check-icon">✔</span>
+          <span>KYC Verified</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dashboard mockup 6: Gemstone Redemption modal -->
+    <div class="panel window-panel window--phone">
+      <div class="window-titlebar window-titlebar--phone">
+        <span class="back-arrow">‹</span>
+        <span class="phone-title">Gemstone Redemption</span>
+        <span class="dots">⋮</span>
+      </div>
+      <div class="window-body window-body--phone window-body--center">
+        <div class="gem-preview">
+          <svg viewBox="0 0 100 100" class="gem-svg gem-svg--sm">
+            <polygon points="50,5 78,28 90,36 50,95 10,36 22,28" fill="#cfe9ff" opacity="0.9"/>
+            <polygon points="50,5 78,28 50,45 22,28" fill="#fff" opacity="0.6"/>
+            <polygon points="22,28 50,45 38,60 10,36" fill="#a9d6f5" opacity="0.8"/>
+            <polygon points="78,28 90,36 62,60 50,45" fill="#7fb9e6" opacity="0.8"/>
+            <polygon points="38,60 50,45 62,60 50,95" fill="#5b9bd5" opacity="0.9"/>
+          </svg>
+        </div>
+        <p class="gem-caption">Diamond – 1.00 Carat<br>Round Cut</p>
+        <div class="field-row"><span>Required GEMX</span><b>5,000.00</b></div>
+        <div class="field-row"><span>Estimated Value</span><b>$2,550.00 USD</b></div>
+        <button class="btn btn--gold btn--block">Redeem Now</button>
+      </div>
+    </div>
+    </div><!-- /.phone-grid -->
+
+  </section>
+
+  <!-- ============ SYSTEM ARCHITECTURE ============ -->
+  <section class="panel arch-panel" id="about">
+    <h2 class="section-title">System Architecture</h2>
+    <div class="arch-flow">
+      <div class="arch-node">
+        <div class="arch-icon">👤</div>
+        <strong>Investor</strong>
+      </div>
+      <div class="arch-arrow">→</div>
+      <div class="arch-node">
+        <div class="arch-icon">🖥</div>
+        <strong>Web / Mobile App</strong>
+        <span>React / Flutter</span>
+      </div>
+      <div class="arch-arrow">→</div>
+      <div class="arch-node">
+        <div class="arch-icon">⇄</div>
+        <strong>API Gateway</strong>
+        <span>Secure APIs</span>
+      </div>
+      <div class="arch-arrow">→</div>
+      <div class="arch-node">
+        <div class="arch-icon">🖧</div>
+        <strong>Backend Server</strong>
+        <span>Node.js / Python</span>
+      </div>
+      <div class="arch-arrow">→</div>
+      <div class="arch-node">
+        <div class="arch-icon">🗄</div>
+        <strong>Database</strong>
+        <span>PostgreSQL</span>
+      </div>
+    </div>
+    <div class="arch-flow arch-flow--bottom">
+      <div class="arch-node">
+        <div class="arch-icon">Ξ</div>
+        <strong>Ethereum Mainnet</strong>
+        <span>ERC-20 Smart Contract</span>
+      </div>
+      <div class="arch-node">
+        <div class="arch-icon">☁</div>
+        <strong>IPFS / Cloud Storage</strong>
+        <span>Documents &amp; Reports</span>
+      </div>
+      <div class="arch-node">
+        <div class="arch-icon">🧑‍💼</div>
+        <strong>KYC / AML Provider</strong>
+        <span>Verification &amp; Screening</span>
+      </div>
+      <div class="arch-node">
+        <div class="arch-icon">🏦</div>
+        <strong>Swiss Custodian</strong>
+        <span>Gemstone Vaults</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ KEY FEATURES ============ -->
+  <section class="panel features-panel" id="tokenomics">
+    <h2 class="section-title">Key Features</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">◈</div>
+        <strong>ERC-20 Token</strong>
+        <span>Ethereum Mainnet</span>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">$</div>
+        <strong>USDT Presale</strong>
+        <span>Secure &amp; Compliant</span>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">✔</div>
+        <strong>KYC / AML</strong>
+        <span>Global Compliance</span>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🛡</div>
+        <strong>Proof of Reserve</strong>
+        <span>Transparent &amp; Audited</span>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🏛</div>
+        <strong>Redemption Portal</strong>
+        <span>Physical Gemstones</span>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">👤</div>
+        <strong>Investor Portal</strong>
+        <span>Real-time Access</span>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📱</div>
+        <strong>iOS &amp; Android Apps</strong>
+        <span>On-the-go Access</span>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔒</div>
+        <strong>Multi-Sig Security</strong>
+        <span>Safe &amp; Decentralized</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REDEMPTION PROCESS ============ -->
+  <section class="panel redemption-panel" id="redemption">
+    <h2 class="section-title">Redemption Process</h2>
+    <div class="redemption-steps">
+      <div class="redemption-step">
+        <span class="step-num">1</span>
+        <strong>Request</strong>
+        <span>User submits redemption request</span>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="redemption-step">
+        <span class="step-num">2</span>
+        <strong>Verification</strong>
+        <span>KYC, token balance &amp; eligibility verification</span>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="redemption-step">
+        <span class="step-num">3</span>
+        <strong>Approval</strong>
+        <span>Admin reviews &amp; approves request</span>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="redemption-step">
+        <span class="step-num">4</span>
+        <strong>Gemstone Release</strong>
+        <span>Custodian ships gemstone to investor</span>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="redemption-step">
+        <span class="step-num">5</span>
+        <strong>Token Burn</strong>
+        <span>Equivalent tokens are burned securely</span>
+      </div>
+    </div>
+    <div class="trust-badges">
+      <div class="badge"><span class="badge-icon">🏛</span>Swiss Issued</div>
+      <div class="badge"><span class="badge-icon">📋</span>Audited Smart Contract</div>
+      <div class="badge"><span class="badge-icon">🛡</span>Insured Reserves</div>
+      <div class="badge"><span class="badge-icon">👁</span>100% Transparent</div>
+      <div class="badge"><span class="badge-icon">✔</span>Globally Compliant</div>
+    </div>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
